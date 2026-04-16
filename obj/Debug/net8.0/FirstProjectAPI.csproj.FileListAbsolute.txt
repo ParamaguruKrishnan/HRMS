@@ -1,0 +1,8 @@
+E:\First Project\FirstProjectAPI\obj\Debug\net8.0\FirstProjectAPI.csproj.AssemblyReference.cache
+E:\First Project\FirstProjectAPI\obj\Debug\net8.0\rpswa.dswa.cache.json
+E:\First Project\FirstProjectAPI\obj\Debug\net8.0\FirstProjectAPI.GeneratedMSBuildEditorConfig.editorconfig
+E:\First Project\FirstProjectAPI\obj\Debug\net8.0\FirstProjectAPI.AssemblyInfoInputs.cache
+E:\First Project\FirstProjectAPI\obj\Debug\net8.0\FirstProjectAPI.AssemblyInfo.cs
+E:\First Project\FirstProjectAPI\obj\Debug\net8.0\FirstProjectAPI.csproj.CoreCompileInputs.cache
+E:\First Project\FirstProjectAPI\obj\Debug\net8.0\FirstProjectAPI.MvcApplicationPartsAssemblyInfo.cs
+E:\First Project\FirstProjectAPI\obj\Debug\net8.0\FirstProjectAPI.MvcApplicationPartsAssemblyInfo.cache

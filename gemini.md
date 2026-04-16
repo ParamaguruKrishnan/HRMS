@@ -1,0 +1,1 @@
+Don't use Repository. Use only Service. While create a DTO use VM as prefix.Backend Tests IS no need., Similarly frontend tests IS no need. 
